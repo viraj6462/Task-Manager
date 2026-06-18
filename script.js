@@ -64,7 +64,7 @@ add.addEventListener("click",function(){
     taskArr.push(obj);
     ui();
 
-    // inp1.value = "";
+    inp1.value = "";
 
 })
 function deletecard(index){
