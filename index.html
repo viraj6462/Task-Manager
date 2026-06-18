@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Header -->
+    <nav>
+        <h1>Task Manager</h1>
+        <button id="themebtn" class="dark">🌙 Dark Mode</button>
+    </nav>
+
+    <!-- Task Form -->
+    <div class="taskform">
+        <h2>Create Task</h2>
+
+        <input
+            type="text"
+            id="task-input"
+            placeholder="Enter Task..."
+        />
+
+        <select id="category">
+            <option>Study</option>
+            <option>Work</option>
+            <option>Personal</option>
+        </select>
+
+        <button id="addbtn">Add Task</button>
+    </div>
+
+    <!-- Counter -->
+    <div class="counter">
+        <p>Completed: <span class="completetask">0</span></p>
+        <p>Pending: <span class = "pendingtask">0</span></p>
+    </div>
+
+    <!-- Tasks -->
+    <div class="tasks">
+        <h2>Tasks</h2>
+
+        <div class="taskcontainer">
+
+            <!-- <div class="taskcard">
+                        <h3>Name:- Learn JavaScript</h3>
+                        <p>Category:- Study</p>
+                        <p>Status:- Pending</p>
+
+                    <div class="buttons">
+                            <button class="edit">Edit</button>
+                            <button class="complete">Complete</button>
+                         <button class="delete">Delete</button>
+                    </div>
+            </div> -->
+            
+
+            <!-- <div class="completed">
+                <h3>Build DOM Project</h3>
+                <p>Category: Work</p>
+                <p>Status: Completed</p>
+
+                <div class="buttons">
+                    <button class="edit">Edit</button>
+                    <button class="delete">Delete</button>
+                </div>
+            </div> -->
+
+        </div>
+    </div>
+
+    <!-- Event Bubbling Demo -->
+    <!-- <div class="event-demo">
+        <h2>Event Bubbling Demo</h2>
+
+        <div id="grandparent">
+            Grandparent
+
+            <div id="parent">
+                Parent
+
+                <button id="child">
+                    Click Me
+                </button>
+
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Browser Rendering Pipeline -->
+    <!-- <div class="pipeline">
+        <h2>Browser Rendering Pipeline</h2>
+
+        <div class="flow">
+            <div class="box">HTML</div>
+            <div>↓</div>
+
+            <div class="box">Parsing</div>
+            <div>↓</div>
+
+            <div class="box">DOM Tree</div>
+
+            <div class="plus">+</div>
+
+            <div class="box">CSS</div>
+            <div>↓</div>
+
+            <div class="box">CSSOM Tree</div>
+            <div>↓</div>
+
+            <div class="box">Render Tree</div>
+            <div>↓</div>
+
+            <div class="box">Paint</div>
+        </div>
+    </div> -->
+
+    <script src="script.js"></script>
+</body>
+</html>
